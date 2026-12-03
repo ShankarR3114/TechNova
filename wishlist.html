@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <style>
+        #main-footer {
+          background-color: #101827;
+          color: white;
+          padding-top: 50px !important;
+          padding-bottom: 30px !important;
+        }
+        .footer-heading {
+          color: #ffc107;
+          font-size: 20px;
+          font-weight: bold;
+          margin-bottom: 20px; 
+        }
+        #main-footer a {
+          color: white;
+          text-decoration: none;
+          transition: 0.3s;
+        }
+
+        #main-footer a:hover {
+          color: #ffc107;
+        }
+        .content {
+           padding : 20px; 
+        }
+
+    </style>
+</head>
+<body>
+     <!-- Navbar -->
+    <nav class="navbar md:navbar-expand bg-primary" data-bs-theme="dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">TechNova</a>
+    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+      <div class="drawer-header">
+        <h5 class="drawer-title" id="navbarDrawerLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div>
+      <div class="drawer-body mb-2 md:mb-0">
+        <ul class="nav navbar-nav me-auto fw-bold">
+          <li class="nav-item">
+            <a class="nav-link active"  href="./index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="./wishlist.html">Wishlist</a>
+          </li>
+          <li class="nav-item">
+            <button class="nav-link active" type="button" data-bs-toggle="menu" aria-expanded="false">
+              Categories
+            </button>
+            <div class="menu">
+              <a class="menu-item" href="./Mobile.html">Mobiles</a>
+              <a class="menu-item" href="./laptop.html">Laptops</a>
+              <a class="menu-item" href="./headphone.html">Headphones</a>
+            </div>
+          </li>
+        </ul>
+        <form class="hstack gap-2" role="search" data-bs-theme="light">
+    <input class="form-control" type="search"
+           placeholder="Search"
+           aria-label="Search"
+           style="width: 90%;"/>
+
+    <button class="btn-solid btn-icon theme-secondary" type="submit">
+
+        <!-- Search Icon -->
+        <svg xmlns="http://www.w3.org/2000/svg"
+             width="20" height="20"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2"
+             stroke-linecap="round"
+             stroke-linejoin="round">
+            <circle cx="10.8" cy="10.8" r="7"></circle>
+            <path d="m16 16 5 5"></path>
+        </svg>
+
+    </button>
+</form>
+        <ul class="nav navbar-nav me-auto fw-bold">
+            <li class="nav-item">
+                <a class="nav-link active"  href="./login.html">Login</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link active"  href="./signin.html">Sign In</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link active"  href="./about.html">About us</a>
+            </li>
+             <li class="nav-item">
+                <a class="nav-link active"  href="./contactus.html">Contact us</a>
+            </li>
+          </ul>
+      </div>
+    </dialog>
+  </div>
+</nav>
+
+<!-- cards -->
+<div class = "content">
+<h4 class = "fw-bolder">My Wishlist</h4>
+<div class="grid text-center grid-cols-4">
+  <div><section class="card hover-lift text-decoration-none shadow-xl shadow-opacity-100 shadow-primary p-3 bg-body rounded" style="max-width: 320px;--bs-hover-lift-transform: translateY(-.5rem); --bs-hover-lift-transition-duration: .1s; ">
+  <img src="https://cdn.jiostore.online/v2/jmd-asp/jdprod/wrkr/products/pictures/item/free/resize-w:150/apple/494841699/0/JExFXaBHnm-GSXpKcxTA-Apple-TV-4K-128-GB-4th-Gen-2026-494841699-1.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h4 class="card-title">Card title</h4>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn-solid theme-primary">Go somewhere</a>
+  </div>
+</section>
+</div>
+  <div><section class="card hover-lift text-decoration-none shadow-xl shadow-opacity-100 shadow-primary p-3 bg-body rounded" style="max-width: 320px;--bs-hover-lift-transform: translateY(-.5rem); --bs-hover-lift-transition-duration: .1s; " >
+  <img src= "https://cdn.jiostore.online/v2/jmd-asp/jdprod/wrkr/products/pictures/item/free/resize-w:150/apple/494833056/0/_K7wP-IhCf-05vE7-UC5-AppleiPhone18Pro-494833056-i-1.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h4 class="card-title">Card title</h4>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn-solid theme-primary">Go somewhere</a>
+  </div>
+</section>
+</div>
+  <div><section class="card hover-lift text-decoration-none shadow-xl shadow-opacity-100 shadow-primary p-3 bg-body rounded" style="max-width: 320px;--bs-hover-lift-transform: translateY(-.5rem); --bs-hover-lift-transition-duration: .1s; " >
+  <img src="https://cdn.jiostore.online/v2/jmd-asp/jdprod/wrkr/products/pictures/item/free/resize-w:250/hp/494742142/0/QurDnIxo63-yhrRynCzL-HP-15-FD0623TU-Laptop-494742142-i-1.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h4 class="card-title">Card title</h4>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn-solid theme-primary">Go somewhere</a>
+  </div>
+</section>
+</div>
+  <div><section class="card hover-lift text-decoration-none shadow-xl shadow-opacity-100 shadow-primary p-3 bg-body rounded" style="max-width: 320px;--bs-hover-lift-transform: translateY(-.5rem); --bs-hover-lift-transition-duration: .1s; " >
+  <img src="https://cdn.jiostore.online/v2/jmd-asp/jdprod/wrkr/products/pictures/item/free/resize-w:150/apple/494743488/0/AMg8wrPjL5-pzGzs6tE9i-MBA-13SKB-494743488-i-1.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h4 class="card-title">Card title</h4>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn-solid theme-primary">Go somewhere</a>
+  </div>
+</section>
+</div>
+</div>
+</div>
+
+
+<!-- footer -->
+<br/><br/>
+<footer id = "main-footer">
+  <div class = "container-fluid" bg-dark text-white p-5"></div>
+      <div class = "container">
+          <div class = "col-md-6 text-center ">
+              <h4 class = "footer-heading">TechZone</h4>
+              <p>Explore the latest electronics, gadgets and accessories at affordable prices.</p>
+          </div>
+          <div class = "grid text-center grid-cols-3">
+              <div class = "col-md-4">
+                  <h4>Quick Links</h4>
+                  <ul class="list-unstyled">
+                    <li><a href="#" class="text-white text-decoration-none">Home</a></li>
+                    <li><a href="#" class="text-white text-decoration-none">wishlist</a></li>
+                    <li><a href="#" class="text-white text-decoration-none">About Us</a></li>
+                    <li><a href="#" class="text-white text-decoration-none">Contact</a></li>
+                </ul>        
+              </div>
+              <div class = "col-md-4">
+                  <h4>Customer Support</h4>
+                  <ul class="list-unstyled">
+                    <li>FAQs</li>
+                    <li>Shipping Policy</li>
+                    <li>Return Policy</li>
+                    <li>Privacy Policy</li>
+                </ul>
+              </div>
+              <div class = "col-md-4">
+                  <h4>Contact Us</h4>
+                  <p>Email: support@techzone.com</p>
+                  <p>Phone: +91 9876543210</p>
+              </div>
+          </div>
+          <hr>
+
+          <div class="text-center">
+              <p class="mb-0">
+              © 2026 TechZone. All Rights Reserved.
+              </p>
+          </div>
+      </div>
+</footer>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+</body>
+</html>

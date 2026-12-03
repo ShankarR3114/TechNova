@@ -1,0 +1,326 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova | Contact Us</title>
+
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* Background Shapes */
+        .shape {
+            position: fixed;
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            filter: blur(40px);
+            z-index: -1;
+        }
+
+        .shape-1 {
+            background: linear-gradient(#ff6b6b, #f97316);
+            top: 5%;
+            left: 5%;
+        }
+
+        .shape-2 {
+            background: linear-gradient(#2563eb, #06b6d4);
+            bottom: 5%;
+            right: 5%;
+        }
+
+        /* Main Container */
+        .contact-container {
+            width: 100%;
+            max-width: 1000px;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            color: white;
+        }
+
+        /* Heading */
+        .contact-container h1 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .contact-tagline {
+            text-align: center;
+            color: #38bdf8;
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        .contact-description {
+            text-align: center;
+            color: #cbd5e1;
+            line-height: 1.8;
+            max-width: 700px;
+            margin: 0 auto 35px;
+        }
+
+        /* Two Column Layout */
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1.3fr;
+            gap: 30px;
+        }
+
+        /* Contact Information */
+        .contact-info h2,
+        .contact-form h2 {
+            font-size: 23px;
+            margin-bottom: 20px;
+        }
+
+        .contact-item {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 18px;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: 0.3s;
+        }
+
+        .contact-item:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-4px);
+        }
+
+        .contact-item h3 {
+            color: #38bdf8;
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+
+        .contact-item p {
+            color: #e2e8f0;
+            line-height: 1.6;
+            overflow-wrap: anywhere;
+        }
+
+        /* Contact Form */
+        .contact-form {
+            background: rgba(255, 255, 255, 0.06);
+            padding: 25px;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #e2e8f0;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 8px;
+            outline: none;
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            font-size: 15px;
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: #cbd5e1;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: #38bdf8;
+            box-shadow: 0 0 8px rgba(56, 189, 248, 0.3);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        /* Submit Button */
+        .contact-btn {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(90deg, #2563eb, #06b6d4);
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .contact-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(6, 182, 212, 0.4);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 700px) {
+            .contact-container {
+                padding: 25px 18px;
+            }
+
+            .contact-container h1 {
+                font-size: 28px;
+            }
+
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-form {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Background Shapes -->
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+
+    <!-- Contact Us Section -->
+    <main class="contact-container">
+
+        <h1>Get In Touch With Us</h1>
+
+        <p class="contact-tagline">We're Here to Help!</p>
+
+        <p class="contact-description">
+            Have a question about a product, need assistance with an order,
+            or looking for more information? We're always happy to hear from you.
+            At TechNova, customer satisfaction is our priority. Reach out to us,
+            and our support team will be happy to assist you.
+        </p>
+
+        <div class="contact-content">
+
+            <!-- Contact Information -->
+            <section class="contact-info">
+
+                <h2>Contact Information</h2>
+
+                <div class="contact-item">
+                    <h3>Email Address</h3>
+                    <p>support@technova.com</p>
+                </div>
+
+                <div class="contact-item">
+                    <h3>Phone Number</h3>
+                    <p>+91 98765 43210</p>
+                </div>
+
+                <div class="contact-item">
+                    <h3>Our Address</h3>
+                    <p>Chennai, Tamil Nadu, India</p>
+                </div>
+
+                <div class="contact-item">
+                    <h3>Working Hours</h3>
+                    <p>Monday – Saturday</p>
+                    <p>9:00 AM – 6:00 PM</p>
+                </div>
+
+            </section>
+
+            <!-- Contact Form -->
+            <section class="contact-form">
+
+                <h2>Send Us a Message</h2>
+
+                <form action="#" method="post">
+
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            placeholder="Enter the subject"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            placeholder="Write your message here..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="contact-btn">
+                        Send Message
+                    </button>
+
+                </form>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glassmorphism Sign Up Form</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #0f172a;
+            position: relative;
+            overflow-x: hidden;
+            padding: 30px 15px;
+        }
+
+        /* Background Shapes */
+        .shape {
+            position: fixed;
+            border-radius: 50%;
+            filter: blur(40px);
+            z-index: 0;
+        }
+
+        .shape-1 {
+            width: 300px;
+            height: 300px;
+            background: linear-gradient(135deg, #ff007f, #ff8c00);
+            top: 10%;
+            left: 15%;
+        }
+
+        .shape-2 {
+            width: 250px;
+            height: 250px;
+            background: linear-gradient(135deg, #00d2ff, #3a7bd5);
+            bottom: 10%;
+            right: 15%;
+        }
+
+        /* Glass Container */
+        .glass-container {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            max-width: 450px;
+            padding: 35px;
+
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+
+            color: #ffffff;
+        }
+
+        .glass-container h2 {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 25px;
+        }
+
+        .input-group {
+            margin-bottom: 17px;
+        }
+
+        .input-group label {
+            display: block;
+            font-size: 14px;
+            margin-bottom: 8px;
+            color: rgba(255, 255, 255, 0.85);
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 12px 15px;
+
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 8px;
+
+            color: #ffffff;
+            font-size: 15px;
+            outline: none;
+
+            transition: border-color 0.3s ease, background 0.3s ease;
+        }
+
+        .input-group input::placeholder {
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        .input-group input:focus {
+            border-color: rgba(255, 255, 255, 0.7);
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        /* Submit Button */
+        .submit-btn {
+            width: 100%;
+            padding: 12px;
+
+            background: #ffffff;
+            color: #0f172a;
+
+            border: none;
+            border-radius: 8px;
+
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+
+            transition: transform 0.2s ease, background 0.3s ease;
+        }
+
+        .submit-btn:hover {
+            background: rgba(255, 255, 255, 0.9);
+            transform: translateY(-2px);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 480px) {
+            .glass-container {
+                padding: 25px 20px;
+            }
+
+            .glass-container h2 {
+                font-size: 24px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Background Shapes -->
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+
+    <!-- Registration Form -->
+    <div class="glass-container">
+
+        <h2>Create Your Account</h2>
+
+        <form action="#" method="post">
+
+            <div class="input-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your full name" required>
+            </div>
+
+            <div class="input-group">
+                <label for="age">Age</label>
+                <input type="number" id="age" name="age"
+                       placeholder="Enter your age"
+                       min="1" max="120" required>
+            </div>
+
+            <div class="input-group">
+                <label for="nationality">Nationality</label>
+                <input type="text" id="nationality" name="nationality"
+                       placeholder="Enter your nationality" required>
+            </div>
+
+            <div class="input-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-group">
+                <label for="city">City</label>
+                <input type="text" id="city" name="city"
+                       placeholder="Enter your city" required>
+            </div>
+
+            <div class="input-group">
+                <label for="pin">PIN Code</label>
+                <input type="text" id="pin" name="pin"
+                       placeholder="Enter your PIN code"
+                       inputmode="numeric"
+                       pattern="[0-9]{6}"
+                       maxlength="6" required>
+            </div>
+
+            <button type="submit" class="submit-btn">
+                Submit Details
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
